@@ -1,0 +1,2 @@
+# KENN-MODZ
+JANGAN LUPA MASUK SL IKY MODZ https://whatsapp.com/channel/0029VbDmh8F8qIzvRW3L3Q1h
